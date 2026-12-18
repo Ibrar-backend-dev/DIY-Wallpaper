@@ -1,0 +1,13 @@
+.git
+.venv
+__pycache__
+*.py[cod]
+.pytest_cache
+.env
+local.env
+docker-data
+data
+backups
+wallstudio.sqlite3
+tests
+seed_data/live

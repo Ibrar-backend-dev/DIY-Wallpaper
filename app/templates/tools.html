@@ -1,0 +1,17 @@
+{% extends "sqladmin/layout.html" %}
+{% block content %}
+<div class="card mb-3"><div class="card-header"><h3 class="card-title">Upload a file</h3></div>
+  <div class="card-body">
+    <form method="post" enctype="multipart/form-data" class="row g-2">
+      <div class="col-md-5"><input class="form-control" type="file" name="file"></div>
+      <div class="col-md-3"><input class="form-control" name="folder" placeholder="folder (e.g. stickers)"></div>
+      <div class="col-md-2"><button class="btn btn-primary" type="submit">Upload</button></div>
+    </form>
+    {% if message %}<div class="mt-3 alert alert-info">{{ message }}{% if url %}: <code>{{ url }}</code>{% endif %}</div>{% endif %}
+  </div></div>
+<div class="card"><div class="card-header"><h3 class="card-title">Live feeds (served on every request, cached until data changes)</h3></div>
+  <div class="card-body"><ul>
+    <li><a href="{{ config_url }}" target="_blank">config</a> — <code>{{ config_url }}</code></li>
+    {% for name, url in feeds.items() %}<li><a href="{{ url }}" target="_blank">{{ name }}</a> — <code>{{ url }}</code></li>{% endfor %}
+  </ul></div></div>
+{% endblock %}

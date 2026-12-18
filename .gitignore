@@ -1,0 +1,12 @@
+data/
+backups/
+docker-data/
+python/
+.venv/
+local.env
+.env
+wallstudio.sqlite3
+__pycache__/
+.pytest_cache/
+seed_data/live/
+*.log

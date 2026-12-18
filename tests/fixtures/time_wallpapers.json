@@ -1,0 +1,50 @@
+[
+  {
+    "id": "time_001",
+    "rank": 1,
+    "photo_01": "https://cdn.example.com/wallpaper-studio/time_wallpaper/time_001/photo_01.webp",
+    "photo_02": "https://cdn.example.com/wallpaper-studio/time_wallpaper/time_001/photo_02.webp"
+  },
+  {
+    "id": "time_002",
+    "rank": 2,
+    "photo_01": "https://cdn.example.com/wallpaper-studio/time_wallpaper/time_002/photo_01.webp",
+    "photo_02": "https://cdn.example.com/wallpaper-studio/time_wallpaper/time_002/photo_02.webp",
+    "photo_03": "https://cdn.example.com/wallpaper-studio/time_wallpaper/time_002/photo_03.webp"
+  },
+  {
+    "id": "time_003",
+    "rank": 3,
+    "photo_01": "https://cdn.example.com/wallpaper-studio/time_wallpaper/time_003/photo_01.webp",
+    "photo_02": "https://cdn.example.com/wallpaper-studio/time_wallpaper/time_003/photo_02.webp",
+    "photo_03": "https://cdn.example.com/wallpaper-studio/time_wallpaper/time_003/photo_03.webp",
+    "photo_04": "https://cdn.example.com/wallpaper-studio/time_wallpaper/time_003/photo_04.webp"
+  },
+  {
+    "id": "time_004",
+    "rank": 4,
+    "photo_01": "https://cdn.example.com/wallpaper-studio/time_wallpaper/time_004/photo_01.webp",
+    "photo_02": "https://cdn.example.com/wallpaper-studio/time_wallpaper/time_004/photo_02.webp",
+    "photo_03": "https://cdn.example.com/wallpaper-studio/time_wallpaper/time_004/photo_03.webp",
+    "photo_04": "https://cdn.example.com/wallpaper-studio/time_wallpaper/time_004/photo_04.webp"
+  },
+  {
+    "id": "time_005",
+    "rank": 5,
+    "photo_01": "https://cdn.example.com/wallpaper-studio/time_wallpaper/time_005/photo_01.webp",
+    "photo_02": "https://cdn.example.com/wallpaper-studio/time_wallpaper/time_005/photo_02.webp"
+  },
+  {
+    "id": "time_006",
+    "rank": 6,
+    "photo_01": "https://cdn.example.com/wallpaper-studio/time_wallpaper/time_006/photo_01.webp",
+    "photo_02": "https://cdn.example.com/wallpaper-studio/time_wallpaper/time_006/photo_02.webp"
+  },
+  {
+    "id": "time_007",
+    "rank": 7,
+    "photo_01": "https://cdn.example.com/wallpaper-studio/time_wallpaper/time_007/photo_01.webp",
+    "photo_02": "https://cdn.example.com/wallpaper-studio/time_wallpaper/time_007/photo_02.webp",
+    "photo_03": "https://cdn.example.com/wallpaper-studio/time_wallpaper/time_007/photo_03.webp"
+  }
+]

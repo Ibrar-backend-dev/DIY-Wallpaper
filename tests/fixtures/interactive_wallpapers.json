@@ -1,0 +1,103 @@
+[
+  {
+    "id": 1,
+    "rank": 1,
+    "photos": [
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_001/photo_01.webp",
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_001/photo_02.webp"
+    ]
+  },
+  {
+    "id": 2,
+    "rank": 2,
+    "photos": [
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_002/photo_01.webp",
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_002/photo_02.webp"
+    ]
+  },
+  {
+    "id": 3,
+    "rank": 3,
+    "photos": [
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_003/photo_01.webp",
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_003/photo_02.webp"
+    ]
+  },
+  {
+    "id": 4,
+    "rank": 4,
+    "photos": [
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_004/photo_01.webp",
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_004/photo_02.webp"
+    ]
+  },
+  {
+    "id": 5,
+    "rank": 5,
+    "photos": [
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_005/photo_01.webp",
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_005/photo_02.webp"
+    ]
+  },
+  {
+    "id": 6,
+    "rank": 6,
+    "photos": [
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_006/photo_01.webp",
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_006/photo_02.webp",
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_006/photo_03.webp",
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_006/photo_04.webp"
+    ]
+  },
+  {
+    "id": 7,
+    "rank": 7,
+    "photos": [
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_007/photo_01.webp",
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_007/photo_02.webp"
+    ]
+  },
+  {
+    "id": 8,
+    "rank": 8,
+    "photos": [
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_008/photo_01.webp",
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_008/photo_02.webp",
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_008/photo_03.webp"
+    ]
+  },
+  {
+    "id": 9,
+    "rank": 9,
+    "photos": [
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_009/photo_01.webp",
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_009/photo_02.webp",
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_009/photo_03.webp",
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_009/photo_04.webp"
+    ]
+  },
+  {
+    "id": 10,
+    "rank": 10,
+    "photos": [
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_010/photo_01.webp",
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_010/photo_02.webp"
+    ]
+  },
+  {
+    "id": 11,
+    "rank": 11,
+    "photos": [
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_011/photo_01.webp",
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_011/photo_02.webp"
+    ]
+  },
+  {
+    "id": 12,
+    "rank": 12,
+    "photos": [
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_012/photo_01.webp",
+      "https://cdn.example.com/wallpaper-studio/touch_wallpaper/touch_012/photo_02.webp"
+    ]
+  }
+]

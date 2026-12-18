@@ -1,0 +1,17 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30
+SQLAlchemy>=2.0,<3
+alembic>=1.13,<2
+psycopg[binary]>=3.1,<4
+boto3>=1.34,<2
+sqladmin>=0.32,<0.40
+WTForms>=3.1,<4
+greenlet>=3
+Jinja2>=3.1
+python-multipart>=0.0.9
+itsdangerous>=2.1
+PyJWT>=2.8,<3
+Pillow>=10
+httpx>=0.27
+pytest>=8
+google-auth>=2.28

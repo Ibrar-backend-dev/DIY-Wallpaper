@@ -1,0 +1,282 @@
+{
+  "_type": "export",
+  "__export_format": 4,
+  "__export_date": "2026-12-16T14:57:00.000Z",
+  "__export_source": "copilot",
+  "resources": [
+    {
+      "_id": "ws-env",
+      "_type": "environment",
+      "parentId": "ws-workspace",
+      "name": "Wallpaper Studio Local",
+      "data": {
+        "base_url": "http://127.0.0.1:8000",
+        "admin_username": "admin",
+        "admin_password": "change-me"
+      },
+      "dataPropertyOrder": {
+        "&": ["base_url", "admin_username", "admin_password"]
+      },
+      "color": null,
+      "isPrivate": false,
+      "metaSortKey": 1
+    },
+    {
+      "_id": "ws-workspace",
+      "_type": "workspace",
+      "parentId": null,
+      "name": "Wallpaper Studio",
+      "description": "Local Wallpaper Studio API",
+      "scope": "collection"
+    },
+    {
+      "_id": "ws-public-group",
+      "_type": "request_group",
+      "parentId": "ws-workspace",
+      "name": "User / Public",
+      "environment": {},
+      "metaSortKey": 10
+    },
+    {
+      "_id": "ws-config",
+      "_type": "request",
+      "parentId": "ws-public-group",
+      "name": "1. Get app configuration",
+      "method": "GET",
+      "url": "{{ _.base_url }}/api/wallstudio/public/config",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": 10
+    },
+    {
+      "_id": "ws-categories",
+      "_type": "request",
+      "parentId": "ws-public-group",
+      "name": "2. List wallpaper categories",
+      "method": "GET",
+      "url": "{{ _.base_url }}/api/wallstudio/public/feeds",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": 20
+    },
+    {
+      "_id": "ws-category",
+      "_type": "request",
+      "parentId": "ws-public-group",
+      "name": "3. Get selected category",
+      "method": "GET",
+      "url": "{{ _.base_url }}/api/wallstudio/public/feeds/wallpapers.json",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": 30
+    },
+    {
+      "_id": "ws-health",
+      "_type": "request",
+      "parentId": "ws-public-group",
+      "name": "Health check",
+      "method": "GET",
+      "url": "{{ _.base_url }}/health",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": 40
+    },
+    {
+      "_id": "ws-category-group",
+      "_type": "request_group",
+      "parentId": "ws-workspace",
+      "name": "Wallpaper Categories",
+      "environment": {},
+      "metaSortKey": 20
+    },
+    {
+      "_id": "ws-cat-wallpapers",
+      "_type": "request",
+      "parentId": "ws-category-group",
+      "name": "Wallpapers",
+      "method": "GET",
+      "url": "{{ _.base_url }}/api/wallstudio/public/feeds/wallpapers.json",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": 10
+    },
+    {
+      "_id": "ws-cat-backgrounds",
+      "_type": "request",
+      "parentId": "ws-category-group",
+      "name": "Backgrounds",
+      "method": "GET",
+      "url": "{{ _.base_url }}/api/wallstudio/public/feeds/backgrounds.json",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": 20
+    },
+    {
+      "_id": "ws-cat-stickers",
+      "_type": "request",
+      "parentId": "ws-category-group",
+      "name": "Stickers",
+      "method": "GET",
+      "url": "{{ _.base_url }}/api/wallstudio/public/feeds/stickers.json",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": 30
+    },
+    {
+      "_id": "ws-cat-theme-categories",
+      "_type": "request",
+      "parentId": "ws-category-group",
+      "name": "Theme categories",
+      "method": "GET",
+      "url": "{{ _.base_url }}/api/wallstudio/public/feeds/theme_categories.json",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": 40
+    },
+    {
+      "_id": "ws-cat-themes",
+      "_type": "request",
+      "parentId": "ws-category-group",
+      "name": "Themes",
+      "method": "GET",
+      "url": "{{ _.base_url }}/api/wallstudio/public/feeds/themes.json",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": 50
+    },
+    {
+      "_id": "ws-cat-icons",
+      "_type": "request",
+      "parentId": "ws-category-group",
+      "name": "Icons",
+      "method": "GET",
+      "url": "{{ _.base_url }}/api/wallstudio/public/feeds/icons.json",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": 60
+    },
+    {
+      "_id": "ws-cat-widgets",
+      "_type": "request",
+      "parentId": "ws-category-group",
+      "name": "Widgets",
+      "method": "GET",
+      "url": "{{ _.base_url }}/api/wallstudio/public/feeds/widgets.json",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": 70
+    },
+    {
+      "_id": "ws-cat-spatial",
+      "_type": "request",
+      "parentId": "ws-category-group",
+      "name": "Spatial wallpapers",
+      "method": "GET",
+      "url": "{{ _.base_url }}/api/wallstudio/public/feeds/spatial_wallpapers.json",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": 80
+    },
+    {
+      "_id": "ws-admin-group",
+      "_type": "request_group",
+      "parentId": "ws-workspace",
+      "name": "Admin",
+      "environment": {},
+      "metaSortKey": 30
+    },
+    {
+      "_id": "ws-admin-login",
+      "_type": "request",
+      "parentId": "ws-admin-group",
+      "name": "Admin login",
+      "method": "POST",
+      "url": "{{ _.base_url }}/admin/login",
+      "body": {
+        "mimeType": "application/x-www-form-urlencoded",
+        "params": [
+          {
+            "name": "username",
+            "value": "{{ _.admin_username }}"
+          },
+          {
+            "name": "password",
+            "value": "{{ _.admin_password }}"
+          }
+        ]
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/x-www-form-urlencoded"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": 10
+    },
+    {
+      "_id": "ws-admin-wallpapers",
+      "_type": "request",
+      "parentId": "ws-admin-group",
+      "name": "Wallpaper category list",
+      "method": "GET",
+      "url": "{{ _.base_url }}/admin/wallpapers/list",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": 20
+    },
+    {
+      "_id": "ws-admin-create",
+      "_type": "request",
+      "parentId": "ws-admin-group",
+      "name": "Create wallpaper form",
+      "method": "GET",
+      "url": "{{ _.base_url }}/admin/wallpapers/create",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": 30
+    },
+    {
+      "_id": "ws-admin-tools",
+      "_type": "request",
+      "parentId": "ws-admin-group",
+      "name": "Media upload tools",
+      "method": "GET",
+      "url": "{{ _.base_url }}/admin/tools",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": 40
+    }
+  ]
+}

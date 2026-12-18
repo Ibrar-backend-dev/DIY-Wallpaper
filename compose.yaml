@@ -1,0 +1,25 @@
+services:
+  wallpaper-api:
+    build: .
+    restart: unless-stopped
+    init: true
+    ports:
+      - "127.0.0.1:${WS_HOST_PORT:-8000}:8000"
+    volumes:
+      - ./docker-data:/data
+    environment:
+      WS_ADMIN_USERNAME: ${WS_ADMIN_USERNAME:?Set WS_ADMIN_USERNAME in .env}
+      WS_ADMIN_PASSWORD: ${WS_ADMIN_PASSWORD:?Set WS_ADMIN_PASSWORD in .env}
+      WS_JWT_SECRET: ${WS_JWT_SECRET:?Set WS_JWT_SECRET in .env}
+      WS_ADMIN_JWT_EXPIRE_MINUTES: ${WS_ADMIN_JWT_EXPIRE_MINUTES:-60}
+      WS_JWT_COOKIE_SECURE: ${WS_JWT_COOKIE_SECURE:-true}
+      WS_DATABASE_URL: ${WS_DATABASE_URL:-sqlite:////data/wallstudio.sqlite3}
+      WS_MEDIA_DIR: /data/media
+      WS_PUBLIC_BASE_URL: ${WS_PUBLIC_BASE_URL:?Set WS_PUBLIC_BASE_URL in .env}
+      WS_USE_CLOUDFLARE_R2: ${WS_USE_CLOUDFLARE_R2:-false}
+      WS_R2_ACCOUNT_ID: ${WS_R2_ACCOUNT_ID:-}
+      WS_R2_ACCESS_KEY_ID: ${WS_R2_ACCESS_KEY_ID:-}
+      WS_R2_SECRET_ACCESS_KEY: ${WS_R2_SECRET_ACCESS_KEY:-}
+      WS_R2_BUCKET: ${WS_R2_BUCKET:-}
+      WS_R2_PUBLIC_URL: ${WS_R2_PUBLIC_URL:-}
+      WS_WORKERS: ${WS_WORKERS:-1}

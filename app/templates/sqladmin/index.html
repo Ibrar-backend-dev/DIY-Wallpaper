@@ -1,0 +1,13 @@
+{% extends "sqladmin/layout.html" %}
+{% block content %}
+<div class="row row-cards">
+  {% for name, n in ws_counts() %}
+  <div class="col-sm-6 col-lg-3">
+    <div class="card card-sm"><div class="card-body">
+      <div class="text-secondary text-uppercase small">{{ name.replace('_', ' ') }}</div>
+      <div class="h2 m-0">{{ "{:,}".format(n) }}</div>
+    </div></div>
+  </div>
+  {% endfor %}
+</div>
+{% endblock %}

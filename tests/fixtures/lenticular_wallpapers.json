@@ -1,0 +1,92 @@
+[
+  {
+    "id": "flip_001",
+    "rank": 1,
+    "content_left": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_001/content_left.webp",
+    "content_center": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_001/content_center.webp",
+    "content_right": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_001/content_right.webp",
+    "content_top": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_001/content_top.webp",
+    "content_bottom": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_001/content_bottom.webp"
+  },
+  {
+    "id": "flip_002",
+    "rank": 2,
+    "content_left": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_002/content_left.webp",
+    "content_center": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_002/content_center.webp",
+    "content_right": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_002/content_right.webp",
+    "content_top": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_002/content_top.webp",
+    "content_bottom": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_002/content_bottom.webp"
+  },
+  {
+    "id": "flip_003",
+    "rank": 3,
+    "content_left": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_003/content_left.webp",
+    "content_center": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_003/content_center.webp",
+    "content_right": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_003/content_right.webp",
+    "content_top": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_003/content_top.webp",
+    "content_bottom": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_003/content_bottom.webp"
+  },
+  {
+    "id": "flip_004",
+    "rank": 4,
+    "content_left": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_004/content_left.webp",
+    "content_center": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_004/content_center.webp",
+    "content_right": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_004/content_right.webp",
+    "content_top": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_004/content_top.webp",
+    "content_bottom": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_004/content_bottom.webp"
+  },
+  {
+    "id": "flip_005",
+    "rank": 5,
+    "content_left": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_005/content_left.webp",
+    "content_center": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_005/content_center.webp",
+    "content_right": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_005/content_right.webp",
+    "content_top": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_005/content_top.webp",
+    "content_bottom": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_005/content_bottom.webp"
+  },
+  {
+    "id": "flip_006",
+    "rank": 6,
+    "content_left": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_006/content_left.webp",
+    "content_center": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_006/content_center.webp",
+    "content_right": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_006/content_right.webp",
+    "content_top": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_006/content_top.webp",
+    "content_bottom": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_006/content_bottom.webp"
+  },
+  {
+    "id": "flip_007",
+    "rank": 7,
+    "content_left": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_007/content_left.webp",
+    "content_center": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_007/content_center.webp",
+    "content_right": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_007/content_right.webp",
+    "content_top": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_007/content_top.webp",
+    "content_bottom": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_007/content_bottom.webp"
+  },
+  {
+    "id": "flip_008",
+    "rank": 8,
+    "content_left": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_008/content_left.webp",
+    "content_center": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_008/content_center.webp",
+    "content_right": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_008/content_right.webp",
+    "content_top": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_008/content_top.webp",
+    "content_bottom": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_008/content_bottom.webp"
+  },
+  {
+    "id": "flip_009",
+    "rank": 9,
+    "content_left": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_009/content_left.webp",
+    "content_center": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_009/content_center.webp",
+    "content_right": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_009/content_right.webp",
+    "content_top": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_009/content_top.webp",
+    "content_bottom": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_009/content_bottom.webp"
+  },
+  {
+    "id": "flip_010",
+    "rank": 10,
+    "content_left": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_010/content_left.webp",
+    "content_center": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_010/content_center.webp",
+    "content_right": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_010/content_right.webp",
+    "content_top": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_010/content_top.webp",
+    "content_bottom": "https://cdn.example.com/theme-art/00000_json/flip_wallpaper_data/flip_010/content_bottom.webp"
+  }
+]
